@@ -1,4 +1,4 @@
-# Panama Mangrove Monitor
+# Panama Mangrove Monitor - try it out in Pages --> 
 
 An interactive dashboard of how green Panama's mangroves stayed from 2013 to 2024, measured from Landsat 8 imagery in Google Earth Engine.
 
