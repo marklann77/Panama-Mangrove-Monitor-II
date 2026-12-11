@@ -1,5 +1,7 @@
 # Panama Mangrove Monitor - try it out in Pages --> 
 
+![Project Screenshot](photo.jpg)
+
 An interactive dashboard of how green Panama's mangroves stayed from 2013 to 2024, measured from Landsat 8 imagery in Google Earth Engine.
 
 **Finding:** greenness inside Panama's mangroves barely moved over the decade (national NDVI 0.843 in 2013, 0.849 in 2024). The national low came in 2016, the year after the strong 2015–16 El Niño. Herrera is the one province with a clear downward trend (−0.019 NDVI per decade).
